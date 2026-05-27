@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form action="">
+        <label for="name">Please enter your name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name">
+        <br><br>
+        <label for="email" >Enter your email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email">
+        <br><br>
+        <label for="password" >Enter your password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password">
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <select name="menu" id="menu">
+        <option value="home">Home</option>
+        <option value="about">About</option>
+        <option value="contact">Contact</option>
+        <option value="services">Services</option>
+    </select>
+    <div id="content">
+        <p>Welcome to our website! Please select an option from the menu above.</p>
+    <textarea name="message" id="message" cols="30" rows="10" placeholder="Enter your message here..."></textarea>
+    <button type="submit">Submit</button>
+    </div>
+
+    <h1 id="Fullname"></h1>
+
+    <script src="script.js">
+    </script>
+</body>
+</html>

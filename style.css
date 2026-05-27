@@ -1,0 +1,58 @@
+form {
+    margin: 2 rem auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 2%;
+    background-color: #f9f9f9;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-align: center;
+    justify-content: center;
+    
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    justify-content: center;
+    display: block;
+    width: 150px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    align-items: center;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #397799;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
